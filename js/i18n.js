@@ -15,7 +15,7 @@
    ===================================================================== */
 window.LSATE_EN = {
   "meta.title": "‘Let Students Talk about Education’ International Conference 2027 | Global Leadership Link (Hong Kong, China) 2027 | Man Kwan Pak Kau College",
-  "meta.desc": "‘Let Students Talk about Education’ International Conference 2027: Experience Day & Poster Design Competition on 14 May 2027, International Conference on 15 May 2027. Theme: Classrooms Without Walls: Building an Inclusive Campus — how school policies and diversified student learning activities can eliminate the social and developmental barriers faced by students with special educational needs, and achieve whole-person development. Organised by Man Kwan Pak Kau College. Registration deadline: 9 April 2027.",
+  "meta.desc": "‘Let Students Talk about Education’ International Conference 2027: Experience Day & Poster Design Competition on 14 May 2027, International Conference on 15 May 2027. Theme: Barrier-Free Education System: Nurturing the Whole Child. Topic: How can school policies and student life programmes be innovated to eliminate the developmental and social hurdles faced by SEN students in your country/region? Organised by Man Kwan Pak Kau College. Registration deadline: 9 April 2027.",
 
   "a11y.skip": "Skip to main content",
   "a11y.home": "‘Let Students Talk about Education’ International Conference 2027 home",
@@ -49,17 +49,17 @@ window.LSATE_EN = {
   "hero.eyebrow": "International Conference 2027",
   "hero.title": "<span class=\"ht-line\">Let Students</span><span class=\"ht-line ht-hl\">Talk</span><span class=\"ht-line ht-small\">about Education</span>",
   "hero.sub": "讓學生談教育",
-  "hero.themeLabel": "2027 Theme · Classrooms Without Walls",
-  "hero.themeText": "Through school policies and diversified learning activities, clear social and developmental barriers for SEN students — and build an inclusive campus.",
+  "hero.themeLabel": "2027 Theme · Barrier-Free Education System",
+  "hero.themeText": "Innovate school policies and student life programmes to remove the developmental and social hurdles SEN students face — nurturing the whole child.",
   "hero.date": "14–15 May 2027",
   "hero.place": "Man Kwan Pak Kau College · Tin Shui Wai",
   "hero.lang": "Presentations in English",
   "hero.deadline": "Register by 9 Apr 2027",
   "hero.cta1": "Register now",
   "hero.cta2": "See the 2027 theme",
-  "hero.b1": "If we open classrooms without walls…",
+  "hero.b1": "What if school had no barriers…",
   "hero.b2": "Can every SEN student thrive?",
-  "hero.b3": "Build an inclusive campus!",
+  "hero.b3": "Nurture the whole child!",
   "hero.mic": "YOUR<br>VOICE",
 
   "cd.title": "Countdown to the conference (15 May)",
@@ -71,7 +71,7 @@ window.LSATE_EN = {
   "cd.note": "Counting down to registration at 8:30 a.m., Saturday 15 May 2027 (Hong Kong time)",
   "cd.done": "The conference day is here! 🎉",
 
-  "marquee": "LET STUDENTS TALK ✦ CLASSROOMS WITHOUT WALLS ✦ INCLUSIVE CAMPUS ✦ SEN SUPPORT ✦ 14–15.05.2027 ✦ REGISTER BY 09.04.2027 ✦ YOUR VOICE MATTERS ✦ ",
+  "marquee": "LET STUDENTS TALK ✦ BARRIER-FREE EDUCATION ✦ NURTURING THE WHOLE CHILD ✦ SEN SUPPORT ✦ 14–15.05.2027 ✦ REGISTER BY 09.04.2027 ✦ YOUR VOICE MATTERS ✦ ",
 
   "about.kicker": "About ‘Let Students Talk about Education’ × GLL",
   "about.title": "Education is <span class=\"hl hl-pink\">your</span> business.",
@@ -90,8 +90,8 @@ window.LSATE_EN = {
   "gll.3d": "Turn patents into feasible business ideas and pitch them to leading organisations and industry experts.",
 
   "theme.kicker": "2027 Theme",
-  "theme.title": "<span class=\"hl hl-yellow\">Classrooms Without Walls: Building an Inclusive Campus</span>",
-  "theme.hook": "How would you use school policies and <strong>diversified student learning activities</strong> to eliminate the <strong>social and developmental barriers</strong> SEN students face — and achieve whole-person development?",
+  "theme.title": "<span class=\"hl hl-yellow\">Barrier-Free Education System: Nurturing the Whole Child</span>",
+  "theme.hook": "How can school policies and <strong>student life programmes</strong> be innovated to eliminate the <strong>developmental and social hurdles</strong> faced by SEN students in your country/region?",
   "theme.officialLabel": "Official theme",
   "theme.zh": "",
   "theme.t1": "📋 School policies",
@@ -99,9 +99,9 @@ window.LSATE_EN = {
   "theme.t3": "📈 Social &amp; developmental barriers",
   "theme.t4": "🤝 Whole-person development",
   "theme.bgT": "Background",
-  "theme.bg": "As society continues to embrace diversity and inclusion, ‘classrooms without walls’ — breaking down barriers and building an inclusive campus — have become ever more important. Students with special educational needs (SEN) often face distinct social and developmental barriers. This year, participants will explore how school policies and diversified student learning activities can eliminate those barriers, foster truly inclusive practice, and help every learner achieve whole-person development. By sharing experiences and solutions, this discussion aims to promote greater understanding and create learning environments where every student can thrive as a whole person.",
+  "theme.bg": "As society continues to embrace diversity and inclusion, a barrier-free education system — nurturing the whole child — has become ever more important. Students with special educational needs (SEN) often face distinct social and developmental barriers. This year, participants will explore how school policies and student life programmes can eliminate those barriers, foster truly inclusive practice, and help every learner achieve whole-person development. By sharing experiences and solutions, this discussion aims to promote greater understanding and create learning environments where every student can thrive as a whole person.",
   "theme.objT": "Objectives",
-  "theme.o1": "Sharing by students from different countries about classrooms without walls and inclusive campuses, school policies and diversified learning activities, and the social and developmental barriers SEN students face — plus possible solutions;",
+  "theme.o1": "Sharing by students from different countries about a barrier-free education system and nurturing the whole child, school policies and student life programmes, and the social and developmental barriers SEN students face — plus possible solutions;",
   "theme.o2": "Keynote speech by a professor from a local university about inclusive education / SEN support and advice for teenagers;",
   "theme.o3": "If domestic or overseas teams choose to attend in person, the organising committee will arrange two days of exchange activities on 14 and 15 May. For teams that wish to stay in Hong Kong for additional learning activities, the committee can help them contact travel agencies, at the teams’ own expense.",
 
@@ -259,7 +259,7 @@ window.LSATE_EN = {
   "past.y26charterEn": "📘 2026 Poster competition charter (PDF, English)",
   "past.y26charterZh": "📘 2026 Poster competition charter (PDF, Chinese)",
   "past.y27t": "Next stop: you!",
-  "past.y27d": "Classrooms Without Walls · Inclusive Campus · 14–15 May",
+  "past.y27d": "Barrier-Free Education System · Nurturing the Whole Child · 14–15 May",
   "past.reachT": "In 2021, students joined from:",
   "past.c1": "Hong Kong",
   "past.c2": "Hangzhou",
